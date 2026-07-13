@@ -6,11 +6,31 @@ Customer::Customer(const std::string& fullName, const std::string& nationalId, c
 {
 	this->customerId = customerId;
 }
-void Customer::SetCutomer(int customerId)
+void Customer::SetCutomerId(int customerId)
 {
 	this->customerId = customerId;
 }
-int Customer::GetCustomer()const
+int Customer::GetCustomerId()const
 {
 	return customerId;
+}
+bool Customer::AddAccount(const Account& account)
+{
+	accounts.push_back(account);
+	return true;
+}
+void Customer::DisplayAccounts()const
+{
+	for (const auto& account : accounts)
+	{
+		account.DisplayInfo();
+	}
+}
+const std::vector<Account>& Customer::GetAccounts()const
+{
+	return accounts;
+}
+std::vector<Account>& Customer::GetAccounts()
+{
+	return accounts;
 }

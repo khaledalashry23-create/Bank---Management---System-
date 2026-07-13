@@ -12,8 +12,11 @@ private:
 public:
 	Account();
 	Account(int accountNumber, double balance, AccountType accountType);
-	void Deposit(double amount);
-	int GetAccountNumber()const;
-	double GetBalance()const;
-	AccountType GetAccountType()const;
+	bool Deposit(double amount);
+	int GetAccountNumber() const;
+	double GetBalance() const;
+	bool Withdraw(double amount);
+	AccountType GetAccountType() const;
+	std::string GetAccountTypeAsString() const; 
+	void DisplayInfo() const;
 };
