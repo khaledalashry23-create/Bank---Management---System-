@@ -85,7 +85,10 @@ Account InputAccountData()
 int main()
 {
 	Bank bank;
-	bank.LoadData();
+	if (!bank.LoadData())
+	{
+		cout << "No previous data found. Starting a new session.\n";
+	}
 	int choice;
 	do
 	{
@@ -123,7 +126,7 @@ int main()
 			}
 			else
 			{
-				cout << "<----- Falid to open  Account ------> \n";
+				cout << "<----- Failed to open  Account ------> \n";
 				cout << endl;
 			}
 			break;
@@ -181,7 +184,7 @@ int main()
 			cin >> amount;
 			if (bank.Transfer(fromAccount, toAccount, amount))
 			{
-				cout << " <---- Transfer Compeleted Successfully -----> \n";
+				cout << " <---- Transfer Completed Successfully -----> \n";
 			}
 			else 
 			{
@@ -223,7 +226,7 @@ int main()
 			break;
 		}
 		default:
-			cout << " <-- Error Choose --> ";
+			cout << " <-- Invalid choice. --> ";
 			cout << "<=========================>";
 			cout << endl;
 		}
