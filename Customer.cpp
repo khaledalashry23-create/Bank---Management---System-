@@ -1,12 +1,14 @@
 #include "Customer.h"
+Customer::Customer() = default;
 Customer::Customer(const std::string& fullName, const std::string& nationalId, const std::string& phoneNumber,
 	const std::string& address,
 	int customerId)
-	:Person(fullName, nationalId, phoneNumber, address)
+: Person(fullName, nationalId, phoneNumber, address),
+customerId (customerId)
 {
-	this->customerId = customerId;
+
 }
-void Customer::SetCutomerId(int customerId)
+void Customer::SetCustomerId(int customerId)
 {
 	this->customerId = customerId;
 }

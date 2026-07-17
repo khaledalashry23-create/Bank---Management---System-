@@ -1,13 +1,11 @@
 #include "Person.h"
 #include<iostream>
-Person::Person()
-{
+Person::Person() = default;
 
-}
-Person::Person(std::string fullName,
-	std::string nationalId,
-	std::string phoneNumber,
-	std::string address)
+Person::Person(const std::string &fullName,
+	const std::string& nationalId,
+	const std::string& phoneNumber,
+	const std::string &address)
 	:
 	fullName(fullName),
 	nationalId(nationalId),
@@ -54,9 +52,7 @@ void Person::DisplayInfo() const
 {
 	std::cout << "\n <------------- Person Information ----------------------> \n";
 	std::cout << "Full Name : " << fullName << '\n';
-	std::cout << "National Id : " << nationalId << '\n';
+	std::cout << "National ID : " << nationalId << '\n';
 	std::cout << "Phone Number : " << phoneNumber << '\n';
 	std::cout << "Address : " << address << '\n';
 }
-
-

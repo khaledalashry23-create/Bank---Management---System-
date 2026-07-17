@@ -59,7 +59,7 @@ std::string  Account:: GetAccountTypeAsString() const
 void Account::DisplayInfo() const
 {
 	std::cout << "================================================\n";
-	std::cout << "============ Account Information =========== \n";
+	std::cout << "============ Account Information =============== \n";
 	std::cout << "=================================================\n";
 	std::cout << "Account Number : " << GetAccountNumber() << "\n";
 	std::cout << "Balance : " <<std::fixed<<std::setprecision(2)<< GetBalance() << "\n";
